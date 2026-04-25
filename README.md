@@ -97,7 +97,7 @@ The project was divided into two major phases:
 
 ---
 
-# 🧹 Phase 1 — Data Cleaning
+#  Phase 1 — Data Cleaning
 
 Before starting the analysis, the dataset required preprocessing to improve data quality and ensure accurate results.
 
